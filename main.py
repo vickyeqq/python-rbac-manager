@@ -8,7 +8,7 @@ from src.models import Usuario
 from src.services import GerenciadorAcesso
 
 def executar_simulacao():
-    user_lana = Usuario("Vitor","Desenvolvedor")
+    user_lana = Usuario("Leandro","Admin")
     acao = "visualizar"
 
     print(f"--- Iniciando validação para : {user_lana.nome} ---")
